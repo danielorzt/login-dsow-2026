@@ -1,0 +1,279 @@
+/* ===========================================
+   Estilos para el Login - DSOW 2026
+   Archivo: styles.css
+   Descripción: Diseño moderno, responsivo y profesional
+   =========================================== */
+
+/* Reset básico y configuración global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tipografía del documento */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    
+    /* Fondo moderno con gradiente */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    
+    /* Patrón sutil para dar más profundidad */
+    background-attachment: fixed;
+}
+
+/* =========================================
+   Contenedor principal - Centrado del login
+   ========================================= */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* =========================================
+   Tarjeta del formulario
+   ========================================= */
+.login-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 40px 35px;
+    width: 100%;
+    max-width: 400px;
+    
+    /* Sombra elegante para efecto de elevación */
+    box-shadow: 
+        0 10px 40px rgba(0, 0, 0, 0.2),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+    
+    /* Animación de entrada suave */
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Animación de entrada */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   Encabezado del login
+   ========================================= */
+.login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-header h1 {
+    color: #333;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    
+    /* Gradiente de texto para título llamativo */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.login-header p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   Formulario
+   ========================================= */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Grupo de input (label + campo) */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    color: #444;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* =========================================
+   Campos de entrada (inputs)
+   ========================================= */
+.input-field {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e1e5ee;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #333;
+    background-color: #f8f9fc;
+    transition: all 0.3s ease;
+}
+
+/* Placeholder estilizado */
+.input-field::placeholder {
+    color: #aab0c6;
+}
+
+/* Estado focus - borde visible y destacado */
+.input-field:focus {
+    outline: none;
+    border-color: #667eea;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+}
+
+/* Estado hover del input */
+.input-field:hover {
+    border-color: #c5cae9;
+}
+
+/* =========================================
+   Contenedor de mensajes
+   ========================================= */
+.message-container {
+    min-height: 24px;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 0 5px;
+}
+
+/* Mensaje de error */
+.message-error {
+    color: #e74c3c;
+    background-color: #fdeaea;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #f5c6cb;
+}
+
+/* Mensaje de éxito */
+.message-success {
+    color: #27ae60;
+    background-color: #e8f8ef;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #c3e6cb;
+}
+
+/* =========================================
+   Botón de ingreso
+   ========================================= */
+.login-button {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+    
+    /* Gradiente del botón */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    
+    /* Transiciones suaves */
+    transition: all 0.3s ease;
+}
+
+/* Hover del botón - efecto de elevación */
+.login-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+/* Estado activo (al hacer clic) */
+.login-button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+/* Estado focus del botón */
+.login-button:focus {
+    outline: none;
+    box-shadow: 
+        0 0 0 4px rgba(102, 126, 234, 0.3),
+        0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+/* =========================================
+   Pie del formulario
+   ========================================= */
+.login-footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.login-footer p {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   Diseño responsivo - Móviles
+   ========================================= */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 25px;
+        border-radius: 12px;
+    }
+    
+    .login-header h1 {
+        font-size: 1.7rem;
+    }
+    
+    .input-field {
+        padding: 12px 14px;
+    }
+    
+    .login-button {
+        padding: 12px 18px;
+    }
+}
+
+/* =========================================
+   Mejoras de accesibilidad
+   ========================================= */
+
+/* Ocultar elementos visualmente pero mantenerlos accesibles */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* Alto contraste para inputs con errores */
+.input-field.input-error {
+    border-color: #e74c3c;
+    background-color: #fff5f5;
+}
+
+.input-field.input-error:focus {
+    box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.15);
+}
